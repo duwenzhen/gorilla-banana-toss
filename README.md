@@ -38,7 +38,7 @@ Instead of breaking bricks with a ball, you're a gorilla tossing banana peels at
 
 1. **Clone the repository**
    ```bash
-   git clone https://github.com/yourusername/gorilla-banana-toss.git
+   git clone https://github.com/duwenzhen/gorilla-banana-toss.git
    cd gorilla-banana-toss
    ```
 
